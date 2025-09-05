@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://himfcs.com
+
+# Sitemaps
+Sitemap: https://himfcs.com/sitemap.xml
